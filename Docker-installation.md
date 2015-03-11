@@ -2,8 +2,12 @@
 
 docker run -t -i piredtu/topfarm /bin/bash
 
-Mounting a local directory in the docker container
+Mounting a local directory in the docker container [(see docker help)](https://docs.docker.com/userguide/dockervolumes/):
 
-docker run -t -i -v $(pwd):/topfarm piredtu/topfarm /bin/bash
+in MacOSX/Linux:
 
-docker run -t -i -v %cd%:/topfarm piredtu/topfarm /bin/bash
+    ``docker run -t -i -v <abs_path>:/topfarm piredtu/topfarm /bin/bash``
+
+in Windows (only files available in you home directory):
+
+    ``docker run -t -i -v /c/Users/<path>:/topfarm piredtu/topfarm /bin/bash``
